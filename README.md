@@ -55,7 +55,7 @@ vizit.sorav.ru/
 
 ## Обратная связь
 
-Если у вас есть идеи, или вы нашли баг, создайте [Issue](https://github.com/Kievsky332/AI_BABUSHKA/issues/new) в этом репозитории или свяжитесь со мной:
+Если у вас есть идеи, или вы нашли баг, создайте [Issue](https://github.com/Kievsky332/vizit.sorav.ru/issues/new) в этом репозитории или свяжитесь со мной:
 
 - **Telegram:** [@imyrj](https://t.me/imyrj)
 - **Email:** admin@sorav.ru
